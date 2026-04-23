@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Language to Text Conversion</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sign Language to Text Conversion</h1>
+            <p>Real-time sign language recognition using your original Python logic</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Video Panel -->
+            <section class="video-panel">
+                <h2>Live Camera Feed</h2>
+                <div class="video-container">
+                    <img id="video-feed" src="/video_feed" alt="Live webcam feed" />
+                    <div class="video-overlay" id="video-overlay">
+                        <div class="loading-spinner"></div>
+                        <p>Initializing camera...</p>
+                    </div>
+                </div>
+                <div class="camera-status" id="camera-status">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Camera Status: Initializing</span>
+                </div>
+            </section>
+
+            <!-- Output Panel -->
+            <section class="output-panel">
+                <h2>Recognition Output</h2>
+                
+                <div class="output-container">
+                    <!-- Character Display -->
+                    <div class="character-display">
+                        <label for="character">Current Character:</label>
+                        <div id="character" class="character-value">-</div>
+                    </div>
+
+                    <!-- Sentence Display -->
+                    <div class="sentence-display">
+                        <label for="sentence">Sentence:</label>
+                        <div id="sentence" class="sentence-value">Start signing to see text...</div>
+                    </div>
+
+                    <!-- Statistics -->
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Predictions:</span>
+                            <span id="prediction-count" class="stat-value">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Characters:</span>
+                            <span id="char-count" class="stat-value">0</span>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <div class="controls">
+                        <button id="clear-btn" class="btn btn-primary">Clear Sentence</button>
+                        <button id="refresh-btn" class="btn btn-secondary">Refresh Connection</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Instructions -->
+        <section class="instructions">
+            <h3>How to Use</h3>
+            <ol>
+                <li>Allow camera access when prompted</li>
+                <li>Position your hand clearly in front of the camera</li>
+                <li>Make sign language gestures slowly and clearly</li>
+                <li>The system will recognize characters and build sentences</li>
+                <li>Use "Clear Sentence" to reset when needed</li>
+            </ol>
+            <p><strong>Note:</strong> This web app uses your original Python prediction logic unchanged.</p>
+        </section>
+    </div>
+
+    <script src="{{ url_for('static', filename='script_bridge.js') }}"></script>
+</body>
+</html>

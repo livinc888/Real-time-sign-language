@@ -1,0 +1,31 @@
+# Sign Language to Text Conversion - Web Application Dependencies
+
+# Core Web Framework
+Flask>=2.3.0
+Werkzeug>=2.3.0
+
+# Computer Vision and Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Machine Learning (using compatible versions)
+tensorflow>=2.16.0
+numpy>=1.24.0
+
+# Hand Tracking
+cvzone>=1.6.0
+
+# Text Processing and Spell Check
+pyenchant>=3.2.0
+
+# Text-to-Speech (for future enhancements)
+pyttsx3>=2.90
+
+# Production Server
+gunicorn>=21.0.0
+
+# Development and Debugging
+python-dotenv>=1.0.0
+
+# Additional utilities
+requests>=2.31.0

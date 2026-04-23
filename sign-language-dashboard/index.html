@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real-Time Sign Language Interpretation Using Deep Learning</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <script>
+      let isRunning = false;
+
+      function runSign() {
+        if (isRunning) return;
+        isRunning = true;
+
+        fetch("http://127.0.0.1:5000/start")
+          .then((res) => res.text())
+          .then((data) => console.log(data))
+          .catch((err) => console.error(err));
+      }
+    </script>
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <!-- Navigation Header -->
+      <header class="nav-header">
+        <div class="nav-content">
+          <h1 class="project-title">
+            <i class="fas fa-sign-language"></i>
+            Real-Time Sign Language Interpretation Using Deep Learning
+          </h1>
+          <div class="nav-tabs">
+            <button class="tab-button active" data-module="animation">
+              <i class="fas fa-film"></i>
+              Text → Animation
+            </button>
+            <button class="tab-button" data-module="sign">
+              <i class="fas fa-hand-paper"></i>
+              Text → Sign
+            </button>
+            <button class="tab-button" onclick="runSign()">
+              <i class="fas fa-keyboard"></i>
+              Sign → Text
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="main-content">
+        <!-- Loading Indicator -->
+        <div class="loading-indicator" id="loadingIndicator">
+          <div class="spinner"></div>
+          <p>Loading module...</p>
+        </div>
+
+        <!-- Iframe Container -->
+        <div class="iframe-container" id="iframeContainer">
+          <iframe id="moduleFrame" src="" frameborder="0" allowfullscreen>
+          </iframe>
+        </div>
+
+        <!-- Welcome Screen -->
+        <div class="welcome-screen" id="welcomeScreen">
+          <div class="welcome-content">
+            <i class="fas fa-sign-language welcome-icon"></i>
+            <h2>Welcome to Sign Language Dashboard</h2>
+            <p>Select a module above to get started:</p>
+            <div class="module-info">
+              <div class="info-card">
+                <i class="fas fa-film"></i>
+                <h3>Text → Animation</h3>
+                <p>Convert text to animated sign language</p>
+              </div>
+              <div class="info-card">
+                <i class="fas fa-hand-paper"></i>
+                <h3>Text → Sign</h3>
+                <p>Convert text to sign language images</p>
+              </div>
+              <div class="info-card" onclick="runSign()">
+                <i class="fas fa-keyboard"></i>
+                <h3>Sign → Text</h3>
+                <p>Convert sign language to text</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+body{
+  margin:0;
+  font-family: "Inter", sans-serif;
+  background:#0a0f1f;
+}
+
+/* HEADER */
+
+.topbar{
+  height:70px;
+  background:linear-gradient(90deg,#2d6cdf,#3b82f6);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 30px;
+  color:white;
+  font-size:20px;
+}
+
+.nav{
+  display:flex;
+  gap:15px;
+}
+
+.navBtn{
+  background:#111;
+  border:none;
+  padding:8px 14px;
+  border-radius:20px;
+  color:white;
+  cursor:pointer;
+}
+
+.navBtn.active{
+  background:#000;
+}
+
+/* MAIN PANEL */
+
+.translator{
+  width:90%;
+  height:600px;
+  margin:30px auto;
+  background:linear-gradient(120deg,#111827,#1f2937);
+  border-radius:20px;
+  display:flex;
+  overflow:hidden;
+  box-shadow:0 0 40px rgba(0,0,0,.6);
+}
+
+/* PANELS */
+
+.panel{
+  flex:1;
+  padding:20px;
+  color:white;
+}
+
+.leftPanel{
+  border-right:1px solid rgba(255,255,255,.08);
+}
+
+/* LANGUAGE BAR */
+
+.langbar{
+  display:flex;
+  gap:20px;
+  margin-bottom:10px;
+  color:#aaa;
+}
+
+.activeLang{
+  color:#3b82f6;
+  font-weight:600;
+}
+
+/* TEXT INPUT */
+
+.textInput{
+  width:100%;
+  height:400px;
+  background:transparent;
+  border:none;
+  outline:none;
+  color:white;
+  font-size:16px;
+}
+
+/* CONTROLS */
+
+.controls{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:10px;
+}
+
+.btnGroup{
+  display:flex;
+  gap:10px;
+}
+
+.playBtn{
+  background:#3b82f6;
+  border:none;
+  padding:8px 14px;
+  border-radius:8px;
+  color:white;
+  cursor:pointer;
+}
+
+.stopBtn{
+  background:#ef4444;
+  border:none;
+  padding:8px 14px;
+  border-radius:8px;
+  color:white;
+  cursor:pointer;
+}
+
+.icon{
+  width:16px;
+  margin-right:6px;
+}
+
+/* SIGN DISPLAY */
+
+.signDisplay{
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+
+.signImage{
+  width:160px;
+  margin-bottom:15px;
+}
+
+.letter{
+  font-size:40px;
+  font-weight:700;
+}
+
+.placeholder{
+  height:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#aaa;
+}

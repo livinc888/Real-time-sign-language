@@ -1,0 +1,34 @@
+<div class="container">
+  <div id="contribute-header">
+    <h1>Advancing Accessible Communication</h1>
+    <p>
+      Our Sign Language Communication System is designed to make communication easier between hearing and speech-impaired individuals and the wider community. The platform converts sign gestures into text and generates visual sign representations from text input. Through continuous improvement and collaboration, we aim to make communication more inclusive and accessible for everyone.
+    </p>
+    <ntkme-github-button user="sign" repo="translate" [count]="true" size="large" />
+  </div>
+
+  <div class="cards-container">
+    @for (card of cards; track card) {
+      <ion-card>
+        <ion-card-header>
+
+          <!-- Title forced to white -->
+          <ion-card-title style="color: white;">
+            <ion-icon [name]="card.icon" />
+            {{ card.title }}
+          </ion-card-title>
+
+          <ion-card-subtitle>{{ card.subtitle }}</ion-card-subtitle>
+        </ion-card-header>
+
+        <ion-card-content>
+          <p>{{ card.content }}</p>
+        </ion-card-content>
+
+        <a href="{{ card.action.url }}" target="_blank">
+          <ion-button fill="clear">{{ card.action.text }}</ion-button>
+        </a>
+      </ion-card>
+    }
+  </div>
+</div>
