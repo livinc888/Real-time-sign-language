@@ -1,6 +1,28 @@
-asl_env/
+# Python virtual environments
 .venv/
-node_modules/
+venv/
+env/
+ENV/
+asl_env/
+
+# Virtual environments inside subfolders
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+**/asl_env/
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Environment variables
 .env
+
+# VS Code
+.vscode/

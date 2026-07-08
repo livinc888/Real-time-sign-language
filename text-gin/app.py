@@ -6,10 +6,9 @@ app = Flask(__name__)
 process = None
 
 # 👉 Your real project folder (use ONE path consistently)
-PROJECT_DIR = r"C:\FinalYearProjectmain\text-gin"
+PROJECT_DIR = r"C:\FINAL\text-gin"
 
-# 👉 Your venv python
-PYTHON_EXE = r"C:\FinalYearProjectmain\text-gin\asl_env\Scripts\python.exe"
+PYTHON_EXE = r"C:\FINAL\text-gin\asl_env\Scripts\python.exe"
 
 # Optional: test route (opens once via blocking call)
 @app.route("/")
